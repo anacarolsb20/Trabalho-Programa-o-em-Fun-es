@@ -1,0 +1,51 @@
+Farrapos;Risco alto 
+Humaitá;Risco alto
+Anchieta;Risco alto 
+Sarandi;Risco alto 
+Santa Rosa de Lima;Risco alto 
+Navegantes;Risco alto 
+São João;Risco alto
+Santa Maria Goretti;Risco alto
+Jardim São Pedro;Risco alto
+Jardim Floresta; Risco moderado
+Jardim Lindóia;Risco moderado
+São Sebastião;Risco moderado
+Costa e Silva;Risco baixo
+Parque Santa fé;Risco baixo
+Higienópolis;Risco baixo
+Passo da areia;Risco moderado
+Cristo Redentor;Risco baixo
+Auxiliadora;Risco baixo
+Boa vista;Risco baixo
+Jardim Europa;Risco baixo
+Vila Ipiranga;Risco baixo
+Jardim Itu;Risco baixo
+Passo das Pedras;Risco baixo
+Jardim Leopoldina;Risco baixo
+Rubem Berta;Risco moderado
+São Geraldo;Risco alto
+Floresta;Risco alto
+Moinhos de Vento;Risco moderado
+Independência;Risco moderado
+Bom Fim;Risco moderado
+Rio Branco;Risco baixo
+Montserrat;Risco baixo
+Bela vista;Risco baixo
+Tres Figueiras;Risco baixo
+Chácara das Pedras;Risco baixo
+Vila Jardim;Risco baixo
+Jardim Sabará;Risco baixo
+Morro Santana;Risco baixo
+Mario Quintana;Risco baixo
+Centro;Risco alto
+Farroupilha;Risco alto
+Cidade Baixa;Risco alto
+Azenha;Risco alto
+Menino Deus;Risco alto
+Santa Cecília;Risco baixo
+Petrópolis;Risco baixo
+Bom Jesus;Risco baixo
+Jardim Carvalho;Risco baixo
+Jardim do Salso;Risco baixo
+Jardim Botânico; Risco baixo
+Praia de Belas;Risco alto
